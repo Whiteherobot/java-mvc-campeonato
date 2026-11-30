@@ -55,3 +55,7 @@ manteniendo el registro de partidos con MVC y `JTable` de la prueba original.
 ## Autor
 
 Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot)). Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
